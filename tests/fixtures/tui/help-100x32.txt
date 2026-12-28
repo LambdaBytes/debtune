@@ -1,0 +1,32 @@
+DebTune / Help / About                                                  Debian 13 Trixie   READ ONLY
+────────────────────────────────────────────────────────────────────────────────────────────────────
+┌ MENU ────────────────┐┌ HELP / ABOUT ────────────────────────────────────────────────────────────┐
+│  Overview            ││KEYS                                                                      █
+│  Networking          ││↑↓ / j k      Move in the menu, or scroll an open screen                  █
+│  Localization        ││Enter         Open the selected screen (one-column layout)                █
+│  System              ││Esc           Back to the menu (one-column layout)                        █
+│  SSH & Access        ││Tab Shift+Tab Move between the editable fields                            █
+│  Services            ││Enter         Edit the field, or accept what was typed or chosen          █
+│  System Updates      ││Space         Toggle a yes or no field of Networking                      █
+│  Diagnostics         ││p             Review the plan of the changes                              █
+│> Help / About        ││PgUp PgDn     Scroll                                                      █
+└──────────────────────┘│r / F5        Read the system again                                       █
+                        │t             Change the theme for this session                           █
+                        │? / F1        This help                                                   █
+                        │q             Quit (asks first if there are changes not applied)          █
+                        │Ctrl+C        Quit at once                                                █
+                        │                                                                          █
+                        │ABOUT                                                                     █
+                        │DebTune 0.1.0-beta.1: Debian configuration from a TUI and a CLI.          █
+                        │Changes made here are only a plan until it is reviewed and applied.       │
+                        │Networking edits the IPv4 of the interfaces DebTune writes. A new route to│
+                        │a destination that has one replaces it. A high-risk plan asks for the name│
+                        │of each interface it changes, and only Space on Apply applies it; if it is│
+                        │not confirmed in time with debtune confirm, it is rolled back by itself.  │
+                        │Theme         dark                                                        │
+                        │                                                                          │
+                        │⠀⠀⣀⣤⣶⠿⠷⠶⠶⣦⣄⡀⠀                                                             │
+                        │⢀⣼⠟⠉⠀⠀⠀⠀⠀⠈⠻⣿⠄                                                             │
+                        └──────────────────────────────────────────────────────────────────────────┘
+
+↑↓ Navigate  PgUp/PgDn Scroll  r Refresh  t Theme  ? Help  q Quit

@@ -1,0 +1,24 @@
+DebTune / Review plan                               Debian 13 Trixie   READ ONLY
+────────────────────────────────────────────────────────────────────────────────
+┌ REVIEW PLAN ─────────────────────────────────────────────────────────────────┐
+│DRIFT_CONFLICT system.timezone was changed outside DebTune since it was last  │
+│applied                                                                       │
+│                                                                              │
+│WARNINGS                                                                      │
+│this system does not run systemd                                              │
+│                                                                              │
+│Preflight     no_drift, owner_confirmed, dependencies_present, rollback_armed │
+│Changes       1 · effects 1                                                   │
+│                                                                              │
+│TECHNICAL DIFF                                                                █
+│/etc/hostname                                                                 █
+│   - file, 11 bytes, mode 644, 0123456789ab                                   █
+│   + decided when applying                                                    █
+│                                                                              █
+│[ Cancel ]   > [ Hide technical diff ]                                        █
+│                                                                              █
+│READ ONLY: the plan is informative. Changing the system needs root: run sudo  █
+│debtune.                                                                      █
+└──────────────────────────────────────────────────────────────────────────────┘
+
+Tab Next  Enter Choose  ↑↓ Scroll  Esc Back  q Quit

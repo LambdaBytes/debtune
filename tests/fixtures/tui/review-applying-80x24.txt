@@ -1,0 +1,24 @@
+DebTune / Review plan                 Debian 13 Trixie   PENDING CHANGES   ADMIN
+────────────────────────────────────────────────────────────────────────────────
+┌ REVIEW PLAN ─────────────────────────────────────────────────────────────────┐
+│APPLYING                                                                      │
+│Transaction   20261111T120000Z-0001                                           │
+│                                                                              │
+│APPLYING 1/2 /etc/hostname                                                    │
+│                                                                              │
+│Keys are ignored until the transaction ends; it ends on its own even if the   │
+│session is lost.                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+Applying the plan: keys are ignored until it ends.
+

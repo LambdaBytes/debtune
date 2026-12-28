@@ -1,0 +1,21 @@
+# comentario del administrador
+[connection]
+id=p3-ens4
+uuid=72a98199-52df-478f-b8a9-ea80303e0dcb
+type=ethernet
+interface-name=ens4
+x-p3-foreign=1
+
+[ethernet]
+mtu=1400
+
+[ipv4]
+method=auto
+dhcp-timeout=45
+dns-search=example.org;
+
+[ipv6]
+method=ignore
+
+[x-p3]
+a=b

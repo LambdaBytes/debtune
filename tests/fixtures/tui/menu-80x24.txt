@@ -1,0 +1,24 @@
+DebTune                                             Debian 13 Trixie   READ ONLY
+────────────────────────────────────────────────────────────────────────────────
+┌ MENU ────────────────────────────────────────────────────────────────────────┐
+│> Overview                                                                    │
+│  Networking                                                                  │
+│  Localization                                                                │
+│  System                                                                      │
+│  SSH & Access                                                                │
+│  Services                                                                    │
+│  System Updates                                                              │
+│  Diagnostics                                                                 │
+│  Help / About                                                                │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+↑↓ Navigate  Enter Open  r Refresh  t Theme  ? Help  q Quit

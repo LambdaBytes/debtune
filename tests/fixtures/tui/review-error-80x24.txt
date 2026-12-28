@@ -1,0 +1,24 @@
+DebTune / Review plan                               Debian 13 Trixie   READ ONLY
+────────────────────────────────────────────────────────────────────────────────
+┌ REVIEW PLAN ─────────────────────────────────────────────────────────────────┐
+│The plan could not be computed:                                               │
+│cannot read the file: x                                                       │
+│                                                                              │
+│> [ Cancel ]                                                                  │
+│                                                                              │
+│READ ONLY: the plan is informative. Changing the system needs root: run sudo  │
+│debtune.                                                                      │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+Tab Next  Enter Choose  ↑↓ Scroll  Esc Back  q Quit

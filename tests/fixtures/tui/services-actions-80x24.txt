@@ -1,0 +1,24 @@
+DebTune / Services                                      Debian 13 Trixie   ADMIN
+────────────────────────────────────────────────────────────────────────────────
+┌ SERVICES ────────────────────────────────────────────────────────────────────┐
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│   ┌ ACTIONS ─────────────────────────────────────────────────────────────┐   │
+│   │cron.service active (running), enabled                                │   │
+│   │                                                                      │   │
+│   │  [ Stop ]    stop it now                                             │   │
+│   │  [ Restart ] stop it and start it again                              │   │
+│   │  [ Reload ]  ask it to reload its configuration                      │   │
+│   │  [ Disable ] do not start it at boot; nothing stops now              │   │
+│   │> [ Back ]                                                            │   │
+│   │                                                                      │   │
+│   │Enter on an action shows its plan; nothing is applied yet.            │   │
+│   └──────────────────────────────────────────────────────────────────────┘   │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+↑↓ Choose  Enter Open  Esc Back

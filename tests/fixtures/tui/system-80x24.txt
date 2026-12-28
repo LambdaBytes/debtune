@@ -1,0 +1,24 @@
+DebTune / System                                    Debian 13 Trixie   READ ONLY
+────────────────────────────────────────────────────────────────────────────────
+┌ SYSTEM ──────────────────────────────────────────────────────────────────────┐
+│  Hostname      bd-gateway                                                    │
+│  OS            Debian GNU/Linux 13 (trixie)                                  │
+│  Kernel        6.12.48+deb13-arm64                                           │
+│  Architecture  aarch64                                                       │
+│  Hardware      Radxa CM3 IO                                                  │
+│  Uptime        3d 14h 10m                                                    │
+│  Memory        3.0 GiB available of 4.0 GiB                                  │
+│  Root FS       23.0 GiB available of 29.0 GiB                                │
+│  [ Review plan ]                                                             │
+│                                                                              │
+│Capability    hostname READ ONLY                                              │
+│Tab moves to the fields, Enter edits one and p reviews the plan of the        │
+│changes.                                                                      │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+↑↓ Scroll  Esc Back  r Refresh  t Theme  ? Help  q Quit

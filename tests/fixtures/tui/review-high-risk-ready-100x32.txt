@@ -1,0 +1,32 @@
+DebTune / Review plan                                                       Debian 13 Trixie   ADMIN
+────────────────────────────────────────────────────────────────────────────────────────────────────
+┌ REVIEW PLAN ─────────────────────────────────────────────────────────────────────────────────────┐
+│                                                                                                  │
+│                                                                                                  │
+│                                                                                                  │
+│                                                                                                  │
+│          ┌ APPLY THIS HIGH-RISK PLAN? ────────────────────────────────────────────────┐          │
+│          │Transaction   20261111T120000Z-0001                                         │          │
+│          │RISK default_route_will_change                                              │          │
+│          │wan0          systemd-networkd reloads and reconfigures it                  │          │
+│          │lan0          systemd-networkd reloads and reconfigures it                  │          │
+│          │Rollback      automatic unless confirmed within 120 s after it is applied   │          │
+│          │If this session is lost, run sudo debtune confirm 20261111T120000Z-0001     │          │
+│          │before that deadline from a new SSH connection (through a changed interface │          │
+│          │if the change affects remote access) or from the local console; if not, the │          │
+│          │change is rolled back then.                                                 │          │
+│          │Type the name of each interface to apply the plan:                          │          │
+│          │  wan0          [wan0] OK                                                   │          │
+│          │  lan0          [lan0] OK                                                   │          │
+│          │                                                                            │          │
+│          │[ Back ]   > [ Apply ]                                                      │          │
+│          │Space on Apply applies; Enter does nothing here; Esc goes back.             │          │
+│          └────────────────────────────────────────────────────────────────────────────┘          │
+│                                                                                                  │
+│                                                                                                  │
+│                                                                                                  │
+│                                                                                                  │
+│                                                                                                  │
+└──────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+Tab Next  type Names  Space Apply  Esc Back

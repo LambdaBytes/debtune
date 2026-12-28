@@ -1,0 +1,15 @@
+[connection]
+id=netplan-ens4
+type=ethernet
+uuid=43fe7dc4-4dc5-3d25-9997-ac8946a7f240
+
+[ethernet]
+wake-on-lan=0
+
+[ipv4]
+method=auto
+
+[ipv6]
+method=ignore
+
+[proxy]

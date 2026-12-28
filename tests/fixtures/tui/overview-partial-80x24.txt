@@ -1,0 +1,24 @@
+DebTune / Overview                                  Debian 13 Trixie   READ ONLY
+────────────────────────────────────────────────────────────────────────────────
+┌ OVERVIEW ────────────────────────────────────────────────────────────────────┐
+│bd-gateway · Uptime 3d 14h 10m                                                █
+│Unavailable · aarch64                                                         █
+│Services 2 failed · Reboot no marker                                          █
+│Updates not read: see System Updates                                          █
+│                                                                              █
+│SYSTEM                                                                        █
+│OS            Debian GNU/Linux 13 (trixie)                                    █
+│Kernel        6.12.48+deb13-arm64                                             █
+│Hardware      Unavailable                                                     █
+│Hostname      bd-gateway                                                      █
+│                                                                              █
+│RESOURCES                                                                     █
+│RAM           Unavailable                                                     █
+│Root FS       6.0 GiB / 29.0 GiB used ███░░░░░░░░░░░░                         █
+│                                                                              █
+│NETWORK                                                                       │
+│Unavailable                                                                   │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+↑↓ Scroll  Esc Back  r Refresh  t Theme  ? Help  q Quit

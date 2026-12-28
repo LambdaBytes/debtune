@@ -1,0 +1,18 @@
+READ ONLY   DebTune
+
+Terminal too small: 60x18. DebTune needs at least 70x20.
+`debtune inventory` shows the same data as text. q quits.
+
+
+
+
+
+
+
+
+
+
+
+
+
+

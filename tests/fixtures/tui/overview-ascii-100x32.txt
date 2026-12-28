@@ -1,0 +1,32 @@
+DebTune / Overview                                                      Debian 13 Trixie   READ ONLY
+----------------------------------------------------------------------------------------------------
++ MENU ----------------++ OVERVIEW ----------------------------------------------------------------+
+|> Overview            ||bd-gateway - Uptime 3d 14h 10m                                            |
+|  Networking          ||Radxa CM3 IO - aarch64                                                    |
+|  Localization        ||Services 2 failed - Reboot no marker                                      |
+|  System              ||Updates not read: see System Updates                                      |
+|  SSH & Access        ||                                                                          |
+|  Services            ||SYSTEM                                                                    |
+|  System Updates      ||OS            Debian GNU/Linux 13 (trixie)                                |
+|  Diagnostics         ||Kernel        6.12.48+deb13-arm64                                         |
+|  Help / About        ||Hardware      Radxa CM3 IO                                                |
++----------------------+|Hostname      bd-gateway                                                  |
+                        |                                                                          |
+                        |RESOURCES                                                                 |
+                        |RAM           1.0 GiB / 4.0 GiB used  ####...........                     |
+                        |Root FS       6.0 GiB / 29.0 GiB used ###............                     |
+                        |                                                                          |
+                        |NETWORK                                                                   |
+                        |end0      UP       192.0.2.50/24  02:11:22:33:44:55                       |
+                        |lo        UNKNOWN  127.0.0.1/8  00:00:00:00:00:00                         |
+         Debian         |+1 more (see Networking)                                                  |
+                        |                                                                          |
+                        |STATE                                                                     |
+                        |Collection    COMPLETE                                                    |
+                        |Changes       edit Networking, Localization, System; p reviews them       |
+                        |                                                                          |
+                        |                                                                          |
+                        |                                                                          |
+                        +--------------------------------------------------------------------------+
+
+Up/Down Navigate  PgUp/PgDn Scroll  r Refresh  t Theme  ? Help  q Quit

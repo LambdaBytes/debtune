@@ -1,0 +1,32 @@
+DebTune / Review plan                                                       Debian 13 Trixie   ADMIN
+────────────────────────────────────────────────────────────────────────────────────────────────────
+┌ REVIEW PLAN ─────────────────────────────────────────────────────────────────────────────────────┐
+│RESULT                                                                                            │
+│Transaction   COMMITTED · 20261215T101500Z-0001                                                   │
+│Action        stop cron.service                                                                   │
+│Before        active (running), enabled                                                           │
+│After         inactive (dead), enabled                                                            │
+│                                                                                                  │
+│Enter closes this screen and reads the system again; debtune status shows the transaction.        │
+│                                                                                                  │
+│                                                                                                  │
+│                                                                                                  │
+│                                                                                                  │
+│                                                                                                  │
+│                                                                                                  │
+│                                                                                                  │
+│                                                                                                  │
+│                                                                                                  │
+│                                                                                                  │
+│                                                                                                  │
+│                                                                                                  │
+│                                                                                                  │
+│                                                                                                  │
+│                                                                                                  │
+│                                                                                                  │
+│                                                                                                  │
+│                                                                                                  │
+│                                                                                                  │
+└──────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+Enter Close  ↑↓ Scroll  q Quit

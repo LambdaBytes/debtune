@@ -1,0 +1,24 @@
+DebTune / Help / About                              Debian 13 Trixie   READ ONLY
+────────────────────────────────────────────────────────────────────────────────
+┌ HELP / ABOUT ────────────────────────────────────────────────────────────────┐
+│KEYS                                                                          █
+│↑↓ / j k      Move in the menu, or scroll an open screen                      █
+│Enter         Open the selected screen (one-column layout)                    █
+│Esc           Back to the menu (one-column layout)                            █
+│Tab Shift+Tab Move between the editable fields                                █
+│Enter         Edit the field, or accept what was typed or chosen              █
+│Space         Toggle a yes or no field of Networking                          █
+│p             Review the plan of the changes                                  █
+│PgUp PgDn     Scroll                                                          │
+│r / F5        Read the system again                                           │
+│t             Change the theme for this session                               │
+│? / F1        This help                                                       │
+│q             Quit (asks first if there are changes not applied)              │
+│Ctrl+C        Quit at once                                                    │
+│                                                                              │
+│ABOUT                                                                         │
+│DebTune 0.1.0-beta.1: Debian configuration from a TUI and a CLI.              │
+│Changes made here are only a plan until it is reviewed and applied.           │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+↑↓ Scroll  Esc Back  r Refresh  t Theme  ? Help  q Quit

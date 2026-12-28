@@ -1,0 +1,24 @@
+DebTune / SSH & Access                              Debian 13 Trixie   READ ONLY
+────────────────────────────────────────────────────────────────────────────────
+┌ SSH & ACCESS ────────────────────────────────────────────────────────────────┐
+│SERVER                                                                        │
+│Package       openssh-server 1:10.0p1-7+deb13u4                               │
+│ssh.service   active, enabled (loaded)                                        │
+│ssh.socket    inactive, disabled (loaded)                                     │
+│                                                                              │
+│CONFIGURATION                                                                 │
+│Unavailable: Diagnostics says why.                                            │
+│                                                                              │
+│Read only: DebTune does not change SSH yet.                                   │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+↑↓ Scroll  Esc Back  r Refresh  t Theme  ? Help  q Quit

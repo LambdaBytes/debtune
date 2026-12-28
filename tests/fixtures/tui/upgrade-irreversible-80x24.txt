@@ -1,0 +1,24 @@
+DebTune / Review plan                                   Debian 13 Trixie   ADMIN
+────────────────────────────────────────────────────────────────────────────────
+┌ REVIEW PLAN ─────────────────────────────────────────────────────────────────┐
+│ ┌ APPLY THIS IRREVERSIBLE PLAN? ───────────────────────────────────────────┐ │
+│ │Transaction   20261212T101500Z-0001                                       │ │
+│ │Changes       1 upgraded, 1 new, 1 removed                                │ │
+│ │RISK packages_will_be_removed                                             │ │
+│ │Packages cannot be rolled back: what dpkg does stays done.                │ │
+│ │To remove: linux-image-6.12.38+deb13-amd64:amd64                          │ │
+│ │The system's APT hooks run as usual, some of them before DebTune checks   │ │
+│ │what dpkg will do; dpkg also runs triggers of other packages.             │ │
+│ │DebTune never reboots. Once APT starts, the upgrade goes on if this       │ │
+│ │session is lost and closes the transaction itself; debtune status shows   │ │
+│ │it.                                                                       │ │
+│ │Type full-upgrade to apply the plan:                                      │ │
+│ │  Mode          []                                                        │ │
+│ │  [ ] Also remove the package listed above                                │ │
+│ │                                                                          │ │
+│ │> [ Back ]   [ Apply ]  type the mode exactly                             │ │
+│ │Space on Apply applies; Enter does nothing here; Esc goes back.           │ │
+│ └──────────────────────────────────────────────────────────────────────────┘ │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+Tab Next  type Mode  Space Select  Esc Back

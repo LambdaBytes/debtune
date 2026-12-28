@@ -1,0 +1,24 @@
+DebTune / Review plan                                   Debian 13 Trixie   ADMIN
+────────────────────────────────────────────────────────────────────────────────
+┌ REVIEW PLAN ─────────────────────────────────────────────────────────────────┐
+│Unit          cron.service                                                    │
+│Action        stop                                                            │
+│Plan          PLANNED · sha256:5e7c5e7c5e7c                                   │
+│Risk          LOW                                                             │
+│Rollback      none: DebTune does not undo it                                  │
+│Transaction   20261215T101500Z-0001                                           │
+│Expires       10:30:00 UTC (15 minutes after it was shown)                    │
+│Session       console                                                         │
+│WARNING its trigger can start it again: cron.socket                           │
+│Now           active (running), enabled                                       │
+│After         inactive                                                        │
+│Also stops    cron-report.service                                             │
+│                                                                              │
+│> [ Cancel ]   [ Apply & verify... ]                                          │
+│                                                                              │
+│Nothing is changed until you confirm. DebTune does not undo the action.       │
+│                                                                              │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+Tab Next  Enter Choose  ↑↓ Scroll  Esc Back  q Quit

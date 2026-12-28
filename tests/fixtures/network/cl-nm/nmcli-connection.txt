@@ -1,0 +1,3 @@
+b82bb808-61cd-3381-b352-fb81af7fa9ed:/run/NetworkManager/system-connections/Wired connection 1.nmconnection
+88870ab8-dede-37a7-8204-41f430a9a68f:/run/NetworkManager/system-connections/Wired connection 2.nmconnection
+5979750b-d67e-4a00-afe5-3b0d3ed5ba6e:/run/NetworkManager/system-connections/lo.nmconnection

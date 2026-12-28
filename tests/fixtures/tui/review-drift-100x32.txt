@@ -1,0 +1,32 @@
+DebTune / Review plan                                                   Debian 13 Trixie   READ ONLY
+────────────────────────────────────────────────────────────────────────────────────────────────────
+┌ REVIEW PLAN ─────────────────────────────────────────────────────────────────────────────────────┐
+│Target        live /                                                                              │
+│Plan          BLOCKED · sha256:0123456789ab                                                       │
+│Risk          LOW · hostname_change_affects_services                                              │
+│                                                                                                  │
+│CHANGES                                                                                           │
+│1. System / Hostname                                                                              │
+│   - bd-gateway                                                                                   │
+│   + new-gw                                                                                       │
+│                                                                                                  │
+│DRIFT                                                                                             │
+│Localization / Timezone                                                                           │
+│   desired Europe/Madrid · last applied Europe/Madrid · now Etc/UTC                               │
+│   [ Adopt current ]   [ Overwrite ]                                                              │
+│                                                                                                  │
+│BLOCKED                                                                                           │
+│DRIFT_CONFLICT system.timezone was changed outside DebTune since it was last applied              │
+│                                                                                                  │
+│WARNINGS                                                                                          │
+│this system does not run systemd                                                                  │
+│                                                                                                  │
+│Preflight     no_drift, owner_confirmed, dependencies_present, rollback_armed                     │
+│Changes       1 · effects 1                                                                       │
+│                                                                                                  │
+│> [ Cancel ]   [ View technical diff ]                                                            │
+│                                                                                                  │
+│READ ONLY: the plan is informative. Changing the system needs root: run sudo debtune.             │
+└──────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+Tab Next  Enter Choose  ↑↓ Scroll  Esc Back  q Quit

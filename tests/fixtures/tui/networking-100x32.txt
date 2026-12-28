@@ -1,0 +1,32 @@
+DebTune / Networking                                                    Debian 13 Trixie   READ ONLY
+────────────────────────────────────────────────────────────────────────────────────────────────────
+┌ MENU ────────────────┐┌ NETWORKING ──────────────────────────────────────────────────────────────┐
+│  Overview            ││Interfaces    3                                                           │
+│> Networking          ││                                                                          │
+│  Localization        ││end0                                                                      │
+│  System              ││Link          UP                                                          │
+│  SSH & Access        ││MAC           02:11:22:33:44:55                                           │
+│  Services            ││IPv4          192.0.2.50/24                                               │
+│  System Updates      ││Owner         systemd-networkd (confirmed)                                │
+│  Diagnostics         ││              config: /etc/systemd/network/20-end0.network                │
+│  Help / About        ││              runtime: networkctl: configured                             │
+└──────────────────────┘│                                                                          │
+                        │lo                                                                        │
+                        │Link          UNKNOWN                                                     │
+                        │MAC           00:00:00:00:00:00                                           │
+                        │IPv4          127.0.0.1/8                                                 │
+                        │Owner         unknown                                                     │
+                        │                                                                          │
+                        │wlan0                                                                     │
+                        │Link          DOWN                                                        │
+                        │MAC           02:11:22:33:44:66                                           │
+                        │IPv4          no IPv4                                                     │
+                        │Owner         unknown                                                     │
+                        │                                                                          │
+                        │Changes       none                                                        │
+                        │                                                                          │
+                        │                                                                          │
+                        │                                                                          │
+                        └──────────────────────────────────────────────────────────────────────────┘
+
+↑↓ Navigate  PgUp/PgDn Scroll  r Refresh  t Theme  ? Help  q Quit

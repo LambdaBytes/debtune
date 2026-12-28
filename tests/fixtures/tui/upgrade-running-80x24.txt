@@ -1,0 +1,24 @@
+DebTune / Review plan                                   Debian 13 Trixie   ADMIN
+────────────────────────────────────────────────────────────────────────────────
+┌ REVIEW PLAN ─────────────────────────────────────────────────────────────────┐
+│APPLYING                                                                      │
+│Transaction   20261212T101500Z-0001                                           │
+│                                                                              │
+│Downloading the packages                                                      │
+│Installing the packages                                                       │
+│57% Configuring libssl3t64                                                    │
+│                                                                              │
+│APT runs in a systemd scope of its own: if you leave or the session is lost,  │
+│it goes on and closes the transaction itself; debtune status shows it.        │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+Applying the packages: q leaves DebTune and the upgrade goes on.
+q Leave

@@ -1,0 +1,24 @@
+DebTune / Review plan                 Debian 13 Trixie   PENDING CHANGES   ADMIN
+────────────────────────────────────────────────────────────────────────────────
+┌ REVIEW PLAN ─────────────────────────────────────────────────────────────────┐
+│NOT APPLIED                                                                   │
+│the system or its sources changed since the plan was shown                    │
+│                                                                              │
+│Nothing was changed. p reviews the plan again; Enter goes back to it.         │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+Enter Back  p Review again

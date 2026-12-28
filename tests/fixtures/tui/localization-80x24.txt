@@ -1,0 +1,24 @@
+DebTune / Localization                              Debian 13 Trixie   READ ONLY
+────────────────────────────────────────────────────────────────────────────────
+┌ LOCALIZATION ────────────────────────────────────────────────────────────────┐
+│LANGUAGE & REGIONAL SETTINGS                                                  │
+│  System locale en_US.UTF-8                                                   │
+│  Also generate en_US.UTF-8, es_ES.UTF-8                                      │
+│  Timezone      Europe / Madrid                                               │
+│  [ Review plan ]                                                             │
+│                                                                              │
+│Capability    locale READ ONLY, timezone READ ONLY                            │
+│Tab moves to the fields, Enter edits one and p reviews the plan of the        │
+│changes.                                                                      │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+↑↓ Scroll  Esc Back  r Refresh  t Theme  ? Help  q Quit

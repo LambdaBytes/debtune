@@ -1,0 +1,24 @@
+DebTune / Review plan                 Debian 13 Trixie   PENDING CHANGES   ADMIN
+────────────────────────────────────────────────────────────────────────────────
+┌ REVIEW PLAN ─────────────────────────────────────────────────────────────────┐
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│   ┌ CONFIRM ─────────────────────────────────────────────────────────────┐   │
+│   │APPLY THIS PLAN?                                                      │   │
+│   │Transaction   20261111T120000Z-0001                                   │   │
+│   │RISK hostname_change_affects_services                                 │   │
+│   │WARN this system does not run systemd                                 │   │
+│   │WARN NO_SYSTEMD text                                                  │   │
+│   │                                                                      │   │
+│   │> [ Back ]   [ Apply ]                                                │   │
+│   └──────────────────────────────────────────────────────────────────────┘   │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+Tab Choose  Enter Confirm  Esc Back

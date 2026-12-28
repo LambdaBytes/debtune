@@ -1,0 +1,24 @@
+DebTune / Overview                                                     READ ONLY
+────────────────────────────────────────────────────────────────────────────────
+┌ OVERVIEW ────────────────────────────────────────────────────────────────────┐
+│nothing could be collected: x                                                 │
+│Press r to try again. `debtune inventory` shows the same data as text.        │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+No data could be read; r tries again.
+↑↓ Scroll  Esc Back  r Refresh  t Theme  ? Help  q Quit

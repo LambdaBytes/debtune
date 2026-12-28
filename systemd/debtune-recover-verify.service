@@ -1,0 +1,21 @@
+# Con los gestores de red en marcha, revierte por tandas cada cambio de red de DebTune sin estado
+# final y verifica lo efectivo: rolled_back, failed o unknown, nunca rolled_back sin verificar.
+[Unit]
+Description=Roll back and verify an unfinished DebTune network change
+Documentation=man:debtune(1)
+# Después de la pila de red y de D-Bus: al apagar, systemd espera a que termine antes de pararlas,
+# porque la reversión las usa.
+After=systemd-networkd.service NetworkManager.service network.target dbus.service
+RequiresMountsFor=/var/lib/debtune
+ConditionPathExists=/var/lib/debtune/network-pending
+# Sale con error mientras alguna transacción no llegue a un estado final.
+StartLimitIntervalSec=0
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/debtune recover --verify
+Restart=on-failure
+RestartSec=2
+
+[Install]
+WantedBy=multi-user.target

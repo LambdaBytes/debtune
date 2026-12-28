@@ -1,0 +1,24 @@
+DebTune / Review plan                                   Debian 13 Trixie   ADMIN
+────────────────────────────────────────────────────────────────────────────────
+┌ REVIEW PLAN ─────────────────────────────────────────────────────────────────┐
+│APPLYING                                                                      │
+│Transaction   20261215T101500Z-0001                                           │
+│Action        stop cron.service                                               │
+│                                                                              │
+│DebTune checks the plan again, systemd acts and DebTune checks what it did…   │
+│                                                                              │
+│If the session is lost, DebTune still waits for the action and saves its      │
+│result; debtune status shows it.                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+Applying the action: keys are ignored until it ends.
+

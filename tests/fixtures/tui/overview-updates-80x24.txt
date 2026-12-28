@@ -1,0 +1,24 @@
+DebTune / Overview                                  Debian 13 Trixie   READ ONLY
+────────────────────────────────────────────────────────────────────────────────
+┌ OVERVIEW ────────────────────────────────────────────────────────────────────┐
+│bd-gateway · Uptime 3d 14h 10m                                                █
+│Radxa CM3 IO · aarch64                                                        █
+│Services 2 failed · Reboot no marker                                          █
+│Updates 1 upgradable (1 full) · read 2026-12-09 22:41 UTC                     █
+│                                                                              █
+│SYSTEM                                                                        █
+│OS            Debian GNU/Linux 13 (trixie)                                    █
+│Kernel        6.12.48+deb13-arm64                                             █
+│Hardware      Radxa CM3 IO                                                    █
+│Hostname      bd-gateway                                                      █
+│                                                                              █
+│RESOURCES                                                                     █
+│RAM           1.0 GiB / 4.0 GiB used  ████░░░░░░░░░░░                         █
+│Root FS       6.0 GiB / 29.0 GiB used ███░░░░░░░░░░░░                         █
+│                                                                              │
+│NETWORK                                                                       │
+│end0      UP       192.0.2.50/24  02:11:22:33:44:55                           │
+│lo        UNKNOWN  127.0.0.1/8  00:00:00:00:00:00                             │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+↑↓ Scroll  Esc Back  r Refresh  t Theme  ? Help  q Quit

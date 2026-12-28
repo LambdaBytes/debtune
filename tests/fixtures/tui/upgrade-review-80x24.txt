@@ -1,0 +1,24 @@
+DebTune / Review plan                                   Debian 13 Trixie   ADMIN
+────────────────────────────────────────────────────────────────────────────────
+┌ REVIEW PLAN ─────────────────────────────────────────────────────────────────┐
+│Mode          full-upgrade                                                    █
+│Plan          PLANNED · sha256:c0ffeec0ffee                                   █
+│Risk          HIGH · packages_will_be_removed                                 █
+│Reversible    no: packages cannot be rolled back                              █
+│Transaction   20261212T101500Z-0001                                           █
+│Expires       10:30:00 UTC (15 minutes after it was shown)                    █
+│Space         download 98.4 MiB, installed unknown                            █
+│Held          linux-image-amd64                                               █
+│                                                                              █
+│CHANGES                                                                       █
+│libssl3t64:amd64 3.5.9-1~deb13u1 → 3.5.10-1~deb13u1 ·                         █
+│Debian-Security:13/stable-security                                            │
+│linux-image-6.12.58+deb13-amd64:amd64 new → 6.12.58-1 · Debian:13.8/stable    │
+│                                                                              │
+│REMOVED (confirmed apart)                                                     │
+│linux-image-6.12.38+deb13-amd64:amd64 6.12.38-1 removed                       │
+│                                                                              │
+│SOURCES                                                                       │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+Tab Next  Enter Choose  ↑↓ Scroll  Esc Back  q Quit

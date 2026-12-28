@@ -1,0 +1,10 @@
+# Dos fuentes de ruta por defecto: una pasarela y una interfaz DHCP que no la rechaza (03 C2).
+schema_version: 1
+network:
+  interfaces:
+    - id: internet
+      match: { name: enp1s0 }
+      ipv4: { method: static, addresses: ["192.0.2.10/24"], gateway: 192.0.2.1 }
+    - id: internal
+      match: { name: enp2s0 }
+      ipv4: { method: dhcp }

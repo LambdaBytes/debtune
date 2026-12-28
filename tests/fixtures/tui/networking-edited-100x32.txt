@@ -1,0 +1,32 @@
+DebTune / Networking                                  Debian 13 Trixie   PENDING CHANGES   READ ONLY
+────────────────────────────────────────────────────────────────────────────────────────────────────
+┌ MENU ────────────────┐┌ NETWORKING ──────────────────────────────────────────────────────────────┐
+│  Overview            ││Interfaces    3                                                           █
+│> Networking          ││                                                                          █
+│  Localization        ││end0                                                                      █
+│  System              ││  Link          UP                                                        █
+│  SSH & Access        ││  MAC           02:11:22:33:44:55                                         █
+│  Services            ││  IPv4          192.0.2.50/24                                             █
+│  System Updates      ││  Owner         systemd-networkd (confirmed)                              █
+│  Diagnostics         ││                config: /etc/systemd/network/20-end0.network              █
+│  Help / About        ││                runtime: networkctl: configured                           █
+└──────────────────────┘│  Notice        OWNED · SUPPORTED                                         █
+                        │  Managed       YES (id uplink)                                           █
+                        │  Address mode  static                                                    █
+                        │  IPv4 address  192.0.2.51/24, 192.0.2.52/24  EDITED                      █
+                        │> Gateway       192.0.2.1 · MANAGED, last applied unknown                 │
+                        │  DNS mode      static                                                    │
+                        │  DNS servers   192.0.2.53 · running 192.0.2.53, 1.1.1.1                  │
+                        │  DNS search    (none)                                                    │
+                        │                LOCKED [Network] Domains= has the routing domain ~corp    │
+                        │  Routes        10.0.0.0/8 via 192.0.2.254                                │
+                        │                0.0.0.0/0 via 192.0.2.9 metric 50 ([Route])               │
+                        │                LOCKED a default route a recipe cannot declare            │
+                        │  New routes    10.1.0.0/16 via 192.0.2.254 metric 10  EDITED             │
+                        │  Running       0.0.0.0/0 via 192.0.2.1                                   │
+                        │                192.0.2.0/24                                              │
+                        │                                                                          │
+                        │lo                                                                        │
+                        └──────────────────────────────────────────────────────────────────────────┘
+
+↑↓ Field  Enter Edit  Tab Next  p Review plan  Esc Menu

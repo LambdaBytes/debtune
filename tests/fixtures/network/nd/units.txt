@@ -1,0 +1,3 @@
+systemd-resolved active
+systemd-networkd active
+NetworkManager inactive

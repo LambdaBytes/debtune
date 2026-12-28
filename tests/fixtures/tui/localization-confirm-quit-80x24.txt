@@ -1,0 +1,24 @@
+DebTune / Localization                Debian 13 Trixie   PENDING CHANGES   ADMIN
+────────────────────────────────────────────────────────────────────────────────
+┌ LOCALIZATION ────────────────────────────────────────────────────────────────┐
+│LANGUAGE & REGIONAL SETTINGS                                                  │
+│> System locale German (Germany)  de_DE.UTF-8  EDITED                         │
+│  Also generate en_US.UTF-8, es_ES.UTF-8                                      │
+│  Timezone      Europe / Madrid                                               │
+│  [ Review plan ]                                                             │
+│                                                                              │
+│Capability    locale READ ONLY, timezone READ ONLY                            │
+│Tab moves to the fields, Enter edits one and p reviews the plan of the        │
+│changes.                                                                      │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+Discard the changes that are not applied and quit? y quits, n goes back
+y Quit  n Back

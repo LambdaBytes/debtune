@@ -1,0 +1,24 @@
+DebTune / Services                                      Debian 13 Trixie   ADMIN
+────────────────────────────────────────────────────────────────────────────────
+┌ SERVICES ────────────────────────────────────────────────────────────────────┐
+│Units loaded in systemd, not every installed one.                             █
+│Tab moves to the units and Enter shows what can be done with one. DebTune does█
+│not undo an action.                                                           █
+│                                                                              █
+│FAILED                                                                        █
+│  bd-sensor.service failed (failed), not-found                                █
+│  nginx.service failed (failed), enabled · A high performance web server and a█
+│reverse proxy server                                                          █
+│                                                                              █
+│SERVICES                                                                      █
+│  apt-daily.service inactive (dead), masked                                   █
+│> cron.service active (running), enabled · Regular background program         │
+│processing daemon                                                             │
+│  dbus.service active (running), static · D-Bus System Message Bus            │
+│  e2scrub_reap.service inactive (dead), enabled · Remove Stale Online ext4    │
+│Metadata Check Snapshots                                                      │
+│  getty@tty1.service active (running), enabled · Getty on tty1                │
+│  ssh.service active (running), enabled · OpenBSD Secure Shell server         │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+↑↓ Unit  Enter Actions  Tab Next  Esc Menu

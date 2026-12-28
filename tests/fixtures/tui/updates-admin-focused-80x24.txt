@@ -1,0 +1,24 @@
+DebTune / System Updates                                Debian 13 Trixie   ADMIN
+────────────────────────────────────────────────────────────────────────────────
+┌ SYSTEM UPDATES ──────────────────────────────────────────────────────────────┐
+│> [ Refresh APT ]                                                             █
+│  [ Review upgrade plan ]                                                     █
+│  [ Review full-upgrade plan ]                                                █
+│Tab moves to the buttons and Enter presses one. full-upgrade may also install █
+│and remove packages; DebTune never reboots.                                   █
+│                                                                              █
+│Read at 2026-12-09 22:41 UTC. The lists are as apt update left them.          █
+│                                                                              █
+│SOURCES                                                                       █
+│stable-security published 2026-12-09, valid until 2026-12-16                  █
+│  /etc/apt/sources.list.d/debian.sources:1                                    │
+│stable-backports published 2026-12-09, EXPIRED 2026-12-08                     │
+│  /etc/apt/sources.list.d/debian.sources:1                                    │
+│                                                                              │
+│SUMMARY                                                                       │
+│Upgrade       1 upgraded, 0 new, 0 removed                                    │
+│Full upgrade  1 upgraded, 1 new, 1 removed                                    │
+│Held          linux-image-amd64                                               │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+↑↓ Button  Enter Press  Tab Next  Esc Menu

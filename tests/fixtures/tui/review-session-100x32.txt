@@ -1,0 +1,32 @@
+DebTune / Review plan                                     Debian 13 Trixie   PENDING CHANGES   ADMIN
+────────────────────────────────────────────────────────────────────────────────────────────────────
+┌ REVIEW PLAN ─────────────────────────────────────────────────────────────────────────────────────┐
+│Target        live /                                                                              │
+│Plan          PLANNED · sha256:0123456789ab                                                       │
+│Risk          LOW · hostname_change_affects_services                                              │
+│Transaction   20261111T120000Z-0001                                                               │
+│Expires       12:15:00 UTC (15 minutes after it was shown)                                        │
+│                                                                                                  │
+│CHANGES                                                                                           │
+│1. System / Hostname                                                                              │
+│   - bd-gateway                                                                                   │
+│   + new-gw                                                                                       │
+│                                                                                                  │
+│WARNINGS                                                                                          │
+│this system does not run systemd                                                                  │
+│NO_SYSTEMD text                                                                                   │
+│                                                                                                  │
+│Preflight     no_drift, owner_confirmed, dependencies_present, rollback_armed                     │
+│Changes       1 · effects 1                                                                       │
+│                                                                                                  │
+│> [ Cancel ]   [ View technical diff ]   [ Apply & verify... ]                                    │
+│                                                                                                  │
+│Nothing is written until you confirm. Only COMMITTED, after verification, is success.             │
+│                                                                                                  │
+│                                                                                                  │
+│                                                                                                  │
+│                                                                                                  │
+│                                                                                                  │
+└──────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+Tab Next  Enter Choose  ↑↓ Scroll  Esc Back  q Quit

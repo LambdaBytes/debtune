@@ -1,0 +1,11 @@
+# Receta v1: los campos de la v1 de 03 C1 (DA-01).
+schema_version: 1
+
+system:
+  hostname: bd-gateway
+  timezone: Europe/Madrid
+  locale:
+    default: en_US.UTF-8
+    generate:
+      - en_US.UTF-8
+      - es_ES.UTF-8

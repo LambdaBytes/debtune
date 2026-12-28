@@ -1,0 +1,32 @@
+DebTune / SSH & Access                                                  Debian 13 Trixie   READ ONLY
+────────────────────────────────────────────────────────────────────────────────────────────────────
+┌ MENU ────────────────┐┌ SSH & ACCESS ────────────────────────────────────────────────────────────┐
+│  Overview            ││SERVER                                                                    │
+│  Networking          ││Package       openssh-server 1:10.0p1-7+deb13u4                           │
+│  Localization        ││ssh.service   active, enabled (loaded)                                    │
+│  System              ││ssh.socket    inactive, disabled (loaded)                                 │
+│> SSH & Access        ││                                                                          │
+│  Services            ││CONFIGURATION                                                             │
+│  System Updates      ││on disk (sshd -G), outside Match blocks; not checked against the running  │
+│  Diagnostics         ││server                                                                    │
+│  Help / About        ││Port          22                                                          │
+└──────────────────────┘│ListenAddress [::]:22, 0.0.0.0:22                                         │
+                        │PermitRootLogin without-password                                          │
+                        │PasswordAuthentication no                                                 │
+                        │KbdInteractiveAuthentication no                                           │
+                        │PubkeyAuthentication yes                                                  │
+                        │AuthenticationMethods any                                                 │
+                        │PermitEmptyPasswords no                                                   │
+                        │AuthorizedKeysFile .ssh/authorized_keys .ssh/authorized_keys2             │
+                        │HostKey       /etc/ssh/ssh_host_rsa_key, /etc/ssh/ssh_host_ecdsa_key,     │
+                        │/etc/ssh/ssh_host_ed25519_key                                             │
+                        │                                                                          │
+                        │Read only: DebTune does not change SSH yet.                               │
+                        │                                                                          │
+                        │                                                                          │
+                        │                                                                          │
+                        │                                                                          │
+                        │                                                                          │
+                        └──────────────────────────────────────────────────────────────────────────┘
+
+↑↓ Navigate  PgUp/PgDn Scroll  r Refresh  t Theme  ? Help  q Quit

@@ -1,0 +1,24 @@
+DebTune / Networking                                Debian 13 Trixie   READ ONLY
+────────────────────────────────────────────────────────────────────────────────
+┌ NETWORKING ──────────────────────────────────────────────────────────────────┐
+│Interfaces    3                                                               █
+│                                                                              █
+│end0                                                                          █
+│  Link          UP                                                            █
+│  MAC           02:11:22:33:44:55                                             █
+│  IPv4          192.0.2.50/24                                                 █
+│  Owner         systemd-networkd (confirmed)                                  █
+│                config: /etc/systemd/network/20-end0.network                  │
+│                runtime: networkctl: configured                               │
+│  Notice        OWNED · SUPPORTED                                             │
+│  Managed       YES (id uplink)                                               │
+│  Address mode  static                                                        │
+│  IPv4 address  192.0.2.50/24 · MANAGED                                       │
+│  Gateway       192.0.2.1 · MANAGED, last applied unknown                     │
+│  DNS mode      static                                                        │
+│  DNS servers   192.0.2.53 · running 192.0.2.53, 1.1.1.1                      │
+│  DNS search    (none)                                                        │
+│                LOCKED [Network] Domains= has the routing domain ~corp        │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+↑↓ Scroll  Esc Back  r Refresh  t Theme  ? Help  q Quit

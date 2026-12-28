@@ -1,0 +1,24 @@
+DebTune / Review plan                                   Debian 13 Trixie   ADMIN
+────────────────────────────────────────────────────────────────────────────────
+┌ REVIEW PLAN ─────────────────────────────────────────────────────────────────┐
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│ ┌ APPLY THIS IRREVERSIBLE ACTION? ─────────────────────────────────────────┐ │
+│ │Transaction   20261215T101500Z-0001                                       │ │
+│ │Action        stop cron.service                                           │ │
+│ │Also stops    cron-report.service                                         │ │
+│ │DebTune does not undo it: if the check fails, the result says what it saw.│ │
+│ │If the session is lost, DebTune still waits for the action and saves its  │ │
+│ │result; debtune status shows it.                                          │ │
+│ │                                                                          │ │
+│ │> [ Back ]   [ Apply ]                                                    │ │
+│ │Space on Apply applies; Enter does nothing here; Esc goes back.           │ │
+│ └──────────────────────────────────────────────────────────────────────────┘ │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+Tab Next  Space Select  Esc Back

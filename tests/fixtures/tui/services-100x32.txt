@@ -1,0 +1,32 @@
+DebTune / Services                                                      Debian 13 Trixie   READ ONLY
+────────────────────────────────────────────────────────────────────────────────────────────────────
+┌ MENU ────────────────┐┌ SERVICES ────────────────────────────────────────────────────────────────┐
+│  Overview            ││Units loaded in systemd, not every installed one.                         █
+│  Networking          ││                                                                          █
+│  Localization        ││FAILED                                                                    █
+│  System              ││bd-sensor.service failed (failed), not-found                              █
+│  SSH & Access        ││nginx.service failed (failed), enabled · A high performance web server and█
+│> Services            ││a reverse proxy server                                                    █
+│  System Updates      ││                                                                          █
+│  Diagnostics         ││SERVICES                                                                  █
+│  Help / About        ││apt-daily.service inactive (dead), masked                                 █
+└──────────────────────┘│cron.service active (running), enabled · Regular background program       █
+                        │processing daemon                                                         █
+                        │dbus.service active (running), static · D-Bus System Message Bus          █
+                        │e2scrub_reap.service inactive (dead), enabled · Remove Stale Online ext4  █
+                        │Metadata Check Snapshots                                                  █
+                        │getty@tty1.service active (running), enabled · Getty on tty1              █
+                        │ssh.service active (running), enabled · OpenBSD Secure Shell server       █
+                        │systemd-journald.service active (running), static · Journal Service       █
+                        │systemd-logind.service active (running), static · User Login Management   █
+                        │systemd-networkd.service active (running), enabled · Network Configuration█
+                        │systemd-resolved.service active (running), enabled · Network Name         █
+                        │Resolution                                                                █
+                        │systemd-timesyncd.service active (running), enabled · Network Time        █
+                        │Synchronization                                                           │
+                        │systemd-udevd.service active (running), static · Rule-based Manager for   │
+                        │Device Events and Files                                                   │
+                        │unattended-upgrades.service active (running), enabled · Unattended        │
+                        └──────────────────────────────────────────────────────────────────────────┘
+
+↑↓ Navigate  PgUp/PgDn Scroll  r Refresh  t Theme  ? Help  q Quit

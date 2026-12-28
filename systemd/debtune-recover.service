@@ -1,0 +1,22 @@
+# Al arrancar con un cambio de red de DebTune sin estado final, restaura sus ficheros antes de que
+# arranquen los gestores de red, sin reactivar nada. La reversión completa y su verificación las
+# hace debtune-recover-verify.service.
+[Unit]
+Description=Restore the files of an unfinished DebTune network change before the network starts
+Documentation=man:debtune(1)
+DefaultDependencies=no
+After=local-fs.target
+Before=network-pre.target systemd-networkd.service NetworkManager.service
+RequiresMountsFor=/var/lib/debtune
+ConditionPathExists=/var/lib/debtune/network-pending
+# Sale con error mientras quede algo sin restaurar: se relanza sin rendirse.
+StartLimitIntervalSec=0
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/debtune recover --boot
+Restart=on-failure
+RestartSec=2
+
+[Install]
+WantedBy=sysinit.target

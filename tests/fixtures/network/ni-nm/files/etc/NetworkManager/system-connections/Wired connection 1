@@ -1,0 +1,14 @@
+
+[connection]
+id=Wired connection 1
+uuid=22da1f97-af04-412e-aae6-3b874a83dea7
+type=802-3-ethernet
+
+[802-3-ethernet]
+
+[ipv4]
+method=auto
+
+[ipv6]
+method=auto
+ip6-privacy=2

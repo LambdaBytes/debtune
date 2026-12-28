@@ -1,0 +1,32 @@
+DebTune / Review plan                                                       Debian 13 Trixie   ADMIN
+────────────────────────────────────────────────────────────────────────────────────────────────────
+┌ REVIEW PLAN ─────────────────────────────────────────────────────────────────────────────────────┐
+│RESULT                                                                                            │
+│Transaction   PARTIAL · 20261212T101500Z-0001                                                     │
+│Code          PARTIAL_APPLY                                                                       │
+│libssl3t64:amd64 3.5.9-1~deb13u1 → 3.5.10-1~deb13u1 · Debian-Security:13/stable-security: done    │
+│linux-image-6.12.58+deb13-amd64:amd64 new → 6.12.58-1 · Debian:13.8/stable: not done              │
+│linux-image-6.12.38+deb13-amd64:amd64 6.12.38-1 removed: unknown                                  │
+│Note: dpkg left work unfinished: run sudo dpkg --configure -a, then debtune updates check         │
+│Conffile      /etc/ssl/openssl.cnf kept; the package's version is /etc/ssl/openssl.cnf.dpkg-dist  │
+│Reboot        required: DebTune never reboots                                                     │
+│                                                                                                  │
+│Enter closes this screen and reads APT again; debtune status shows the transaction.               │
+│                                                                                                  │
+│                                                                                                  │
+│                                                                                                  │
+│                                                                                                  │
+│                                                                                                  │
+│                                                                                                  │
+│                                                                                                  │
+│                                                                                                  │
+│                                                                                                  │
+│                                                                                                  │
+│                                                                                                  │
+│                                                                                                  │
+│                                                                                                  │
+│                                                                                                  │
+│                                                                                                  │
+└──────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+Enter Close  ↑↓ Scroll  q Quit

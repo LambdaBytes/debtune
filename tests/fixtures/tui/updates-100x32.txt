@@ -1,0 +1,32 @@
+DebTune / System Updates                                                Debian 13 Trixie   READ ONLY
+────────────────────────────────────────────────────────────────────────────────────────────────────
+┌ MENU ────────────────┐┌ SYSTEM UPDATES ──────────────────────────────────────────────────────────┐
+│  Overview            ││Read at 2026-12-09 22:41 UTC. The lists are as apt update left them.      │
+│  Networking          ││                                                                          │
+│  Localization        ││SOURCES                                                                   │
+│  System              ││stable-security published 2026-12-09, valid until 2026-12-16              │
+│  SSH & Access        ││  /etc/apt/sources.list.d/debian.sources:1                                │
+│  Services            ││stable-backports published 2026-12-09, EXPIRED 2026-12-08                 │
+│> System Updates      ││  /etc/apt/sources.list.d/debian.sources:1                                │
+│  Diagnostics         ││                                                                          │
+│  Help / About        ││SUMMARY                                                                   │
+└──────────────────────┘│Upgrade       1 upgraded, 0 new, 0 removed                                │
+                        │Full upgrade  1 upgraded, 1 new, 1 removed                                │
+                        │Held          linux-image-amd64                                           │
+                        │Reboot        asked for by libssl3t64                                     │
+                        │dpkg audit    nothing reported                                            │
+                        │                                                                          │
+                        │UPGRADE                                                                   │
+                        │libssl3t64 3.5.9-1~deb13u1 → 3.5.10-1~deb13u1 ·                           │
+                        │Debian-Security:13/stable-security                                        │
+                        │                                                                          │
+                        │FULL UPGRADE                                                              │
+                        │libssl3t64 3.5.9-1~deb13u1 → 3.5.10-1~deb13u1 ·                           │
+                        │Debian-Security:13/stable-security                                        │
+                        │linux-image-6.12.58+deb13-amd64 new → 6.12.58-1 · Debian:13.8/stable      │
+                        │linux-image-6.12.38+deb13-amd64 removed                                   │
+                        │                                                                          │
+                        │Read only: sudo debtune refreshes the lists and applies updates from here.│
+                        └──────────────────────────────────────────────────────────────────────────┘
+
+↑↓ Navigate  PgUp/PgDn Scroll  r Refresh  t Theme  ? Help  q Quit

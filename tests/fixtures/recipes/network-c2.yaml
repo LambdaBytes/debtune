@@ -1,0 +1,27 @@
+# 03 C2: dos NIC, una sola ruta por defecto y una ruta específica (plan de P3, §2.7).
+schema_version: 1
+
+network:
+  backend: detect
+  interfaces:
+    - id: internet
+      match: { name: enp1s0 }
+      ipv4:
+        method: static
+        addresses: ["192.0.2.10/24"]
+        gateway: 192.0.2.1
+      dns:
+        method: static
+        servers: ["1.1.1.1", "9.9.9.9"]
+
+    - id: internal
+      match: { name: enp2s0 }
+      ipv4:
+        method: static
+        addresses: ["198.51.100.10/24"]
+      routes:
+        - destination: 10.0.0.0/8
+          via: 198.51.100.1
+          metric: 100
+      dns:
+        method: inherit

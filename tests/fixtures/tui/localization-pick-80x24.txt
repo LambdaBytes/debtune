@@ -1,0 +1,24 @@
+DebTune / Localization                Debian 13 Trixie   PENDING CHANGES   ADMIN
+────────────────────────────────────────────────────────────────────────────────
+┌ LOCALIZATION ────────────────────────────────────────────────────────────────┐
+│Choose the system locale                                                      │
+│Filter        de                                                              │
+│> German (Austria)  de_AT.UTF-8                                               │
+│  German (Germany)  de_DE.UTF-8                                               │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+↑↓ Choose  type Filter  Enter Accept  Esc Cancel

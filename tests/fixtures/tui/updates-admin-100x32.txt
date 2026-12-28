@@ -1,0 +1,32 @@
+DebTune / System Updates                                                    Debian 13 Trixie   ADMIN
+────────────────────────────────────────────────────────────────────────────────────────────────────
+┌ MENU ────────────────┐┌ SYSTEM UPDATES ──────────────────────────────────────────────────────────┐
+│  Overview            ││  [ Refresh APT ]                                                         █
+│  Networking          ││  [ Review upgrade plan ]                                                 █
+│  Localization        ││  [ Review full-upgrade plan ]                                            █
+│  System              ││Tab moves to the buttons and Enter presses one. full-upgrade may also     █
+│  SSH & Access        ││install and remove packages; DebTune never reboots.                       █
+│  Services            ││                                                                          █
+│> System Updates      ││Read at 2026-12-09 22:41 UTC. The lists are as apt update left them.      █
+│  Diagnostics         ││                                                                          █
+│  Help / About        ││SOURCES                                                                   █
+└──────────────────────┘│stable-security published 2026-12-09, valid until 2026-12-16              █
+                        │  /etc/apt/sources.list.d/debian.sources:1                                █
+                        │stable-backports published 2026-12-09, EXPIRED 2026-12-08                 █
+                        │  /etc/apt/sources.list.d/debian.sources:1                                █
+                        │                                                                          █
+                        │SUMMARY                                                                   █
+                        │Upgrade       1 upgraded, 0 new, 0 removed                                █
+                        │Full upgrade  1 upgraded, 1 new, 1 removed                                █
+                        │Held          linux-image-amd64                                           █
+                        │Reboot        asked for by libssl3t64                                     █
+                        │dpkg audit    nothing reported                                            █
+                        │                                                                          █
+                        │UPGRADE                                                                   █
+                        │libssl3t64 3.5.9-1~deb13u1 → 3.5.10-1~deb13u1 ·                           │
+                        │Debian-Security:13/stable-security                                        │
+                        │                                                                          │
+                        │FULL UPGRADE                                                              │
+                        └──────────────────────────────────────────────────────────────────────────┘
+
+↑↓ Navigate  PgUp/PgDn Scroll  r Refresh  t Theme  ? Help  q Quit

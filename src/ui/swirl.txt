@@ -1,0 +1,12 @@
+# Debian swirl: braille rendering of the Debian Open Use Logo (openlogo-nd.svg),
+# Copyright (c) 1999 Software in the Public Interest, Inc., https://www.debian.org/logos/
+# This modified version (converted to braille text by tools/swirl/make-swirl.py) is licensed
+# under CC BY-SA 3.0 Unported: https://creativecommons.org/licenses/by-sa/3.0/
+# Debian is a registered trademark of Software in the Public Interest, Inc.
+⠀⠀⣀⣤⣶⠿⠷⠶⠶⣦⣄⡀⠀
+⢀⣼⠟⠉⠀⠀⠀⠀⠀⠈⠻⣿⠄
+⣾⠃⠀⠀⠀⡔⠉⠀⠀⠀⠀⣿⠀
+⣿⠀⠀⠀⠈⢇⠀⠀⠀⠀⣠⠟⠀
+⢹⣄⠀⠀⠀⠈⠓⠒⠒⠊⠁⠀⠀
+⠀⠹⣆⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠈⠓⠦⣀⠀⠀⠀⠀⠀⠀⠀

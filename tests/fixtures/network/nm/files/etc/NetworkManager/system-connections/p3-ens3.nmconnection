@@ -1,0 +1,17 @@
+[connection]
+id=p3-ens3
+uuid=2ea1bcd4-9ecf-489a-87f3-d59bd178bb75
+type=ethernet
+interface-name=ens3
+timestamp=1794488224
+
+[ethernet]
+
+[ipv4]
+method=auto
+
+[ipv6]
+addr-gen-mode=default
+method=auto
+
+[proxy]
